@@ -70,4 +70,16 @@
   }
   search.addEventListener('keydown', event => { if (event.key === 'Enter') runSearch(); });
   search.addEventListener('search', () => { if (!search.value) clearMarks(); });
+
+  document.querySelectorAll('.photo-carousel').forEach(carousel => {
+    const track = carousel.querySelector('.carousel-track');
+    const previous = carousel.querySelector('.carousel-prev');
+    const next = carousel.querySelector('.carousel-next');
+    const step = () => {
+      const slide = track.querySelector('.carousel-slide');
+      return slide ? slide.getBoundingClientRect().width + 10 : track.clientWidth;
+    };
+    previous?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    next?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  });
 })();

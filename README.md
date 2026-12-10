@@ -1,29 +1,16 @@
-# Enciclopedia cultural de Ostuacán
+# Culturas y tradiciones de Ostuacán, Chiapas
 
-Sitio web estático, responsivo y listo para GitHub Pages. El diseño se inspira en la estructura enciclopédica de Wikipedia: fondo blanco, tipografía sobria, enlaces azules, índice lateral, secciones y ficha informativa.
+Sitio estático tipo enciclopedia desarrollado con HTML, CSS y JavaScript, listo para publicarse en GitHub Pages.
 
-## Archivos
+## Contenido
+- Artículo con apartados de historia, festividades, gastronomía, música y danza, preservación cultural e impacto comunitario.
+- Índice lateral y búsqueda dentro del artículo.
+- Galerías horizontales con controles y desplazamiento táctil.
+- Ficha municipal con mapa incrustado y enlace a Google Maps.
+- Logotipo del tigre dorado en encabezado y pie de página, además de favicon.
 
-Todos los archivos están en la raíz del proyecto, sin carpetas:
+## Publicación
+Conserva `index.html`, `styles.css`, `script.js` y la carpeta `assets` en la raíz del repositorio. En GitHub, habilita Pages desde la rama y carpeta que contenga `index.html`.
 
-- `index.html`: contenido y estructura.
-- `styles.css`: diseño adaptable a celular, tableta y computadora.
-- `script.js`: menú móvil, índice activo y búsqueda dentro del artículo.
-
-## Fotografías reales y créditos
-
-Las fotografías visibles se cargan desde Wikimedia Commons mediante sus URL públicas. Por tanto, se necesita conexión a internet al abrir la página. Las imágenes no están guardadas como archivos locales dentro de este ZIP. Los créditos, licencias y enlaces a las fichas originales están en la sección **Referencias** de la página.
-
-Importante: las fotos del río corresponden a Ostuacán; la procesión zoque, el platillo de chipilín y la agrupación de marimba documentan expresiones culturales de Chiapas en general y no deben interpretarse como fotografías de eventos específicos de Ostuacán.
-
-## Publicar en GitHub Pages
-
-1. Descomprime el ZIP.
-2. Sube todos los archivos directamente a la raíz del repositorio.
-3. En GitHub, entra a **Settings → Pages**.
-4. Selecciona **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-5. Guarda los cambios.
-
-## Referencias del contenido
-
-El texto recibido contenía llamadas bibliográficas [1] a [10], pero no los datos de las obras correspondientes. Se conservaron las llamadas y se marcaron como pendientes para no inventar fuentes. Conviene completar esas referencias con documentos oficiales, académicos o testimonios comunitarios.
+## Nota
+El mapa requiere conexión a internet. El resto del sitio y sus fotografías están guardados localmente y pueden abrirse sin conexión, aunque la búsqueda y navegación funcionan en el navegador. Las fuentes del artículo están enlazadas en la sección Referencias.
